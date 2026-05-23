@@ -1,0 +1,9 @@
+{
+  "appId": "com.mahfujit.studentapp",
+  "appName": "Student Entry",
+  "webDir": "www",
+  "server": {
+    "url": "https://script.google.com/macros/s/AKfycbz-3lKVVT6Sk2B8U2ZF0Z8psq9NDXzmcb0ioBH7FputwXHNMtwgNLLefpnZ_3jJu6zmXQ/exec",
+    "cleartext": true
+  }
+}
